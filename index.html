@@ -514,7 +514,7 @@ function renderScore(){elScore.textContent=st.pts+' / '+(Q.length*2)+' točk';}
 function intro(){
   clearTimeout(finT);cancelAnimationFrame(travelRaf);
   st={i:-1,pts:0,hint:false,done:false,sel:-1};setScene('world',0);renderDots();renderScore();
-  elCard.innerHTML='<h1>Živjo! Jaz sem Petra.</h1><p class="lead">Moja pot do vaše skupine vodi skozi štiri države. V vsaki te čaka eno vprašanje o njeni znanosti, zgodovini ali hrani. Namig stane eno točko, nihče pa ne preverja virov.</p><button class="go" id="start">Začnimo</button>';
+  elCard.innerHTML='<h1>Živjo! Jaz sem Petra.</h1><p class="lead">Moja pot do vaše skupine vodi skozi štiri države. V vsaki te čaka eno vprašanje o njeni znanosti, zgodovini ali hrani. Namig stane eno točko.</p><button class="go" id="start">Začnimo</button>';
   document.getElementById('start').onclick=function(){st.i=0;question();};
 }
 var travelRaf=null;
